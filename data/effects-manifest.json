@@ -1,0 +1,1142 @@
+{
+  "schemaVersion": 1,
+  "repoSlug": "duongbirken2510/birken-tiktok-gifts",
+  "releaseTag": "media-v1",
+  "updatedAt": "2026-12-30T11:15:00+07:00",
+  "iconsPack": {
+    "fileName": "icons-pack.zip",
+    "iconCount": 1254,
+    "sizeBytes": 11755770,
+    "sha256": "e6e5eba742e306f391d09ce39810fb8e237e5a1d75d458922b3f992eeea09e20"
+  },
+  "effectCount": 50,
+  "effects": [
+    {
+      "id": "hoa-hong-tiktok",
+      "fileName": "hoa-hong-tiktok.webm",
+      "posterFile": "hoa-hong-tiktok.jpg",
+      "nameVi": "Hoa Hồng tiktok",
+      "nameEn": "TikTok Rose",
+      "category": "tiktok_classic",
+      "renderMode": "native_alpha",
+      "width": 1080,
+      "height": 1920,
+      "durationSec": 3.28,
+      "hasAudio": true,
+      "sizeBytes": 471717,
+      "sha256": "502d5a8c879e9e5b3277360b960b158238ea5bb4f13e3e3f232ac03c55ab1d52",
+      "minCoinsHint": 1,
+      "matchedGiftIds": [
+        5655
+      ],
+      "keywords": [
+        "hoa hồng",
+        "rose"
+      ]
+    },
+    {
+      "id": "tiktok",
+      "fileName": "tiktok.webm",
+      "posterFile": "tiktok.jpg",
+      "nameVi": "Tiktok",
+      "nameEn": "TikTok Neon Emblem",
+      "category": "tiktok_classic",
+      "renderMode": "native_alpha",
+      "width": 1080,
+      "height": 1920,
+      "durationSec": 5.04,
+      "hasAudio": true,
+      "sizeBytes": 1911935,
+      "sha256": "4c5859593a7718ffa50b9aa88963640c8a1c8715cae1e1773c539f9caee61a58",
+      "minCoinsHint": 1,
+      "matchedGiftIds": [
+        5269
+      ],
+      "keywords": [
+        "tiktok"
+      ]
+    },
+    {
+      "id": "trai-tim-chao-mung",
+      "fileName": "trai-tim-chao-mung.webm",
+      "posterFile": "trai-tim-chao-mung.jpg",
+      "nameVi": "Trái tim chào mừng",
+      "nameEn": "Welcome Heart",
+      "category": "tiktok_classic",
+      "renderMode": "native_alpha",
+      "width": 720,
+      "height": 1280,
+      "durationSec": 2.67,
+      "hasAudio": false,
+      "sizeBytes": 272343,
+      "sha256": "7d73b44790a704618c1978436a8194e0271e9b58517800cbb0e4eb8fedab7018",
+      "minCoinsHint": 1,
+      "matchedGiftIds": [
+        5586,
+        5660,
+        7934
+      ],
+      "keywords": [
+        "trái tim",
+        "tim",
+        "heart",
+        "thả tim"
+      ]
+    },
+    {
+      "id": "diem-sang-thang-cap",
+      "fileName": "diem-sang-thang-cap.webm",
+      "posterFile": "diem-sang-thang-cap.jpg",
+      "nameVi": "Điểm sáng thăng cấp",
+      "nameEn": "Level-Up Spark",
+      "category": "tiktok_classic",
+      "renderMode": "native_alpha",
+      "width": 720,
+      "height": 1280,
+      "durationSec": 3.0,
+      "hasAudio": false,
+      "sizeBytes": 233582,
+      "sha256": "094fc9d03548640a960811d3da1e17be309ac36c993488d5e1fa35f3a125564f",
+      "minCoinsHint": 1,
+      "matchedGiftIds": [],
+      "keywords": [
+        "level up",
+        "thăng cấp",
+        "tiktok",
+        "gg"
+      ]
+    },
+    {
+      "id": "rose-hand",
+      "fileName": "rose-hand.webm",
+      "posterFile": "rose-hand.jpg",
+      "nameVi": "Rose Hand",
+      "nameEn": "Hand Heart & Rose",
+      "category": "tiktok_classic",
+      "renderMode": "native_alpha",
+      "width": 720,
+      "height": 1280,
+      "durationSec": 3.0,
+      "hasAudio": false,
+      "sizeBytes": 304357,
+      "sha256": "00637dd789ec1313b855a7390ae109cadcc7ad4d8597317f02447eb05b3d4c00",
+      "minCoinsHint": 5,
+      "matchedGiftIds": [
+        5487
+      ],
+      "keywords": [
+        "bắn tim",
+        "finger heart",
+        "rose hand",
+        "hoa hồng"
+      ]
+    },
+    {
+      "id": "tym-doi-nam",
+      "fileName": "tym-doi-nam.webm",
+      "posterFile": "tym-doi-nam.jpg",
+      "nameVi": "Tym đội Nam",
+      "nameEn": "Team Boy Heart",
+      "category": "tiktok_classic",
+      "renderMode": "native_alpha",
+      "width": 1080,
+      "height": 1920,
+      "durationSec": 5.95,
+      "hasAudio": true,
+      "sizeBytes": 1931998,
+      "sha256": "8bb6a4279deced1cb5167df58c999b82d587caf5684608725303b5f25e789295",
+      "minCoinsHint": 5,
+      "matchedGiftIds": [],
+      "keywords": [
+        "đội nam",
+        "boy",
+        "team bracelet"
+      ]
+    },
+    {
+      "id": "tym-doi-nu",
+      "fileName": "tym-doi-nu.webm",
+      "posterFile": "tym-doi-nu.jpg",
+      "nameVi": "Tym đội nữ",
+      "nameEn": "Team Girl Heart",
+      "category": "tiktok_classic",
+      "renderMode": "native_alpha",
+      "width": 1080,
+      "height": 1920,
+      "durationSec": 5.95,
+      "hasAudio": true,
+      "sizeBytes": 1702747,
+      "sha256": "b9ec904c8b9e9e93d14a9563c6c7a2069fb1b3acd586ae5353203c31b4dd505c",
+      "minCoinsHint": 5,
+      "matchedGiftIds": [],
+      "keywords": [
+        "đội nữ",
+        "girl",
+        "nữ"
+      ]
+    },
+    {
+      "id": "yeu-ban",
+      "fileName": "yeu-ban.webm",
+      "posterFile": "yeu-ban.jpg",
+      "nameVi": "Yêu bạn",
+      "nameEn": "Love You",
+      "category": "tiktok_classic",
+      "renderMode": "native_alpha",
+      "width": 720,
+      "height": 1280,
+      "durationSec": 3.0,
+      "hasAudio": false,
+      "sizeBytes": 221767,
+      "sha256": "5b5945c1eebf76ae5ed1b19df6589dd83f13cb2145be2cbd821f5be9be7d737d",
+      "minCoinsHint": 10,
+      "matchedGiftIds": [
+        5779
+      ],
+      "keywords": [
+        "i love you",
+        "yêu bạn",
+        "love you"
+      ]
+    },
+    {
+      "id": "den-treo",
+      "fileName": "den-treo.webm",
+      "posterFile": "den-treo.jpg",
+      "nameVi": "Đèn treo",
+      "nameEn": "Festive Hanging Lanterns",
+      "category": "tet_royal",
+      "renderMode": "native_alpha",
+      "width": 720,
+      "height": 1280,
+      "durationSec": 3.0,
+      "hasAudio": false,
+      "sizeBytes": 1289517,
+      "sha256": "0646538e7025c936e2c8a4b25e63974c10ccfd66f4a8d664b7c4a00772103dfe",
+      "minCoinsHint": 10,
+      "matchedGiftIds": [],
+      "keywords": [
+        "đèn lồng",
+        "lantern",
+        "đèn treo"
+      ]
+    },
+    {
+      "id": "niem-vui-lo-lung",
+      "fileName": "niem-vui-lo-lung.webm",
+      "posterFile": "niem-vui-lo-lung.jpg",
+      "nameVi": "Niềm vui lơ lửng",
+      "nameEn": "Floating Joy Balloons",
+      "category": "tiktok_classic",
+      "renderMode": "native_alpha",
+      "width": 720,
+      "height": 1280,
+      "durationSec": 4.03,
+      "hasAudio": false,
+      "sizeBytes": 754548,
+      "sha256": "ce45d8cb285ca971528192e369df87b0e911b39c297a96b43eae50c78262a440",
+      "minCoinsHint": 15,
+      "matchedGiftIds": [],
+      "keywords": [
+        "bóng bay",
+        "balloon",
+        "niềm vui"
+      ]
+    },
+    {
+      "id": "o-khoa-tinh-nhan",
+      "fileName": "o-khoa-tinh-nhan.webm",
+      "posterFile": "o-khoa-tinh-nhan.jpg",
+      "nameVi": "Ổ khóa tình nhân",
+      "nameEn": "Lover's Lock",
+      "category": "tiktok_classic",
+      "renderMode": "native_alpha",
+      "width": 720,
+      "height": 1280,
+      "durationSec": 2.7,
+      "hasAudio": false,
+      "sizeBytes": 556205,
+      "sha256": "405f0fc3951ed2970bddb9ec439e5d29898537b8083ddbcba6919f1ae3d21afc",
+      "minCoinsHint": 20,
+      "matchedGiftIds": [],
+      "keywords": [
+        "ổ khóa",
+        "lock",
+        "love"
+      ]
+    },
+    {
+      "id": "chao-dap",
+      "fileName": "chao-dap.webm",
+      "posterFile": "chao-dap.jpg",
+      "nameVi": "Chảo Đập",
+      "nameEn": "Comedic Frying Pan Bonk",
+      "category": "funny_gag",
+      "renderMode": "native_alpha",
+      "width": 1080,
+      "height": 1920,
+      "durationSec": 10.06,
+      "hasAudio": true,
+      "sizeBytes": 3381170,
+      "sha256": "b9c06fb55d6eda0c2cd87dfc232b7b07138a11d90f409fd898ea37f3e827665f",
+      "minCoinsHint": 30,
+      "matchedGiftIds": [],
+      "keywords": [
+        "chảo",
+        "pan",
+        "bật",
+        "đập"
+      ]
+    },
+    {
+      "id": "hoa-khoe-sac-lang-man",
+      "fileName": "hoa-khoe-sac-lang-man.webm",
+      "posterFile": "hoa-khoe-sac-lang-man.jpg",
+      "nameVi": "Hoa khoe sắc lãng mạn",
+      "nameEn": "Romantic Blooming Flowers",
+      "category": "tiktok_classic",
+      "renderMode": "native_alpha",
+      "width": 720,
+      "height": 1280,
+      "durationSec": 5.9,
+      "hasAudio": false,
+      "sizeBytes": 1974935,
+      "sha256": "bcb3469a27d6dbd188ec854efd315d8cc3fc42c66ff9ea1e761a5de6b73bb482",
+      "minCoinsHint": 30,
+      "matchedGiftIds": [
+        5780
+      ],
+      "keywords": [
+        "bó hoa",
+        "hoa khoe sắc",
+        "bouquet",
+        "hoa sen"
+      ]
+    },
+    {
+      "id": "dam-ga-con-chay-tan-loan",
+      "fileName": "dam-ga-con-chay-tan-loan.webm",
+      "posterFile": "dam-ga-con-chay-tan-loan.jpg",
+      "nameVi": "Đám gà con chạy tán loạn",
+      "nameEn": "Chaotic Baby Chicks Stampede",
+      "category": "funny_gag",
+      "renderMode": "native_alpha",
+      "width": 720,
+      "height": 1280,
+      "durationSec": 6.7,
+      "hasAudio": true,
+      "sizeBytes": 2469208,
+      "sha256": "b9810c050635f4f684a4dd158c964bd61363097a9b42ce6b4fa61ce81943b589",
+      "minCoinsHint": 30,
+      "matchedGiftIds": [],
+      "keywords": [
+        "gà con",
+        "chick",
+        "gà",
+        "vịt"
+      ]
+    },
+    {
+      "id": "sheep-leap",
+      "fileName": "sheep-leap.webm",
+      "posterFile": "sheep-leap.jpg",
+      "nameVi": "Sheep Leap",
+      "nameEn": "Jumping Fluffy Sheep",
+      "category": "funny_gag",
+      "renderMode": "native_alpha",
+      "width": 720,
+      "height": 1280,
+      "durationSec": 4.0,
+      "hasAudio": false,
+      "sizeBytes": 3356506,
+      "sha256": "418087be5fe858786dab59795a8ac0904137b623b291deb5dd3ab8d2c3dd0e61",
+      "minCoinsHint": 50,
+      "matchedGiftIds": [],
+      "keywords": [
+        "cừu",
+        "sheep",
+        "gấu",
+        "mishka"
+      ]
+    },
+    {
+      "id": "dia-vinyl",
+      "fileName": "dia-vinyl.webm",
+      "posterFile": "dia-vinyl.jpg",
+      "nameVi": "Đĩa vinyl",
+      "nameEn": "Retro Vinyl Record",
+      "category": "tiktok_classic",
+      "renderMode": "native_alpha",
+      "width": 720,
+      "height": 1280,
+      "durationSec": 3.97,
+      "hasAudio": false,
+      "sizeBytes": 1933406,
+      "sha256": "f417bff30191416c5aa2663c3348e5308c9951bf235109834662d6de9bc4937f",
+      "minCoinsHint": 50,
+      "matchedGiftIds": [],
+      "keywords": [
+        "vinyl",
+        "đĩa nhạc",
+        "music"
+      ]
+    },
+    {
+      "id": "hoa-hong-tim",
+      "fileName": "hoa-hong-tim.webm",
+      "posterFile": "hoa-hong-tim.jpg",
+      "nameVi": "Hoa Hồng Tím",
+      "nameEn": "Mystic Purple Rose",
+      "category": "tiktok_classic",
+      "renderMode": "native_alpha",
+      "width": 1080,
+      "height": 1920,
+      "durationSec": 4.01,
+      "hasAudio": true,
+      "sizeBytes": 4107165,
+      "sha256": "a1a0aa8dd4e208b2037347bcb2e076d664a9b61782cdef73be6b38d2d133b2a2",
+      "minCoinsHint": 99,
+      "matchedGiftIds": [],
+      "keywords": [
+        "hoa hồng tím",
+        "purple rose"
+      ]
+    },
+    {
+      "id": "ruy-bang-khoe-sac",
+      "fileName": "ruy-bang-khoe-sac.webm",
+      "posterFile": "ruy-bang-khoe-sac.jpg",
+      "nameVi": "Ruy băng khoe sắc",
+      "nameEn": "Colorful Celebration Ribbons",
+      "category": "tiktok_classic",
+      "renderMode": "native_alpha",
+      "width": 720,
+      "height": 1280,
+      "durationSec": 3.03,
+      "hasAudio": false,
+      "sizeBytes": 3362705,
+      "sha256": "ea3dd1e1e67154f8e74bf95ef6d51b47c976b7a38214a9549f5ba1ddd5dee5a8",
+      "minCoinsHint": 99,
+      "matchedGiftIds": [],
+      "keywords": [
+        "ruy băng",
+        "ribbon",
+        "chúc mừng"
+      ]
+    },
+    {
+      "id": "tham-do-tiktok",
+      "fileName": "tham-do-tiktok.webm",
+      "posterFile": "tham-do-tiktok.jpg",
+      "nameVi": "Thảm đỏ TikTok",
+      "nameEn": "TikTok VIP Red Carpet",
+      "category": "tiktok_classic",
+      "renderMode": "native_alpha",
+      "width": 720,
+      "height": 1280,
+      "durationSec": 6.0,
+      "hasAudio": false,
+      "sizeBytes": 2528264,
+      "sha256": "8d341d89f98cf17bfb4b138522b6c8b9d70204d16d0b5babcc70f9f8d7142708",
+      "minCoinsHint": 99,
+      "matchedGiftIds": [],
+      "keywords": [
+        "thảm đỏ",
+        "red carpet",
+        "ngôi sao"
+      ]
+    },
+    {
+      "id": "ao-choang-an-ky-cua-leon",
+      "fileName": "ao-choang-an-ky-cua-leon.webm",
+      "posterFile": "ao-choang-an-ky-cua-leon.jpg",
+      "nameVi": "Áo choàng ấn ký của Leon",
+      "nameEn": "Leon's Emblem Cloak",
+      "category": "tiktok_classic",
+      "renderMode": "native_alpha",
+      "width": 720,
+      "height": 1280,
+      "durationSec": 5.63,
+      "hasAudio": false,
+      "sizeBytes": 2708150,
+      "sha256": "4fbe8ba5baee8b0970bf40004f4cb3425d9c6a31e935c252ecbb2ac63e381062",
+      "minCoinsHint": 99,
+      "matchedGiftIds": [],
+      "keywords": [
+        "áo choàng",
+        "leon",
+        "cloak"
+      ]
+    },
+    {
+      "id": "am-nhac-soi-dong",
+      "fileName": "am-nhac-soi-dong.webm",
+      "posterFile": "am-nhac-soi-dong.jpg",
+      "nameVi": "Âm nhạc sôi động",
+      "nameEn": "Vibrant Music Beats",
+      "category": "tiktok_classic",
+      "renderMode": "native_alpha",
+      "width": 720,
+      "height": 1280,
+      "durationSec": 5.77,
+      "hasAudio": false,
+      "sizeBytes": 3413481,
+      "sha256": "ef5545729873987074f3c828535612fabdbd8552a9f5f30a30f04fa33f7cbcf2",
+      "minCoinsHint": 99,
+      "matchedGiftIds": [],
+      "keywords": [
+        "âm nhạc",
+        "music",
+        "mic",
+        "loa"
+      ]
+    },
+    {
+      "id": "dam-cuoi",
+      "fileName": "dam-cuoi.webm",
+      "posterFile": "dam-cuoi.jpg",
+      "nameVi": "Đám cưới",
+      "nameEn": "Romantic Wedding Celebration",
+      "category": "tiktok_classic",
+      "renderMode": "native_alpha",
+      "width": 720,
+      "height": 1280,
+      "durationSec": 4.0,
+      "hasAudio": false,
+      "sizeBytes": 1589338,
+      "sha256": "ccf4df82dc920a22b1167c3b83c4bcff9b886736ba6576c0fbc7d451b43f63a6",
+      "minCoinsHint": 99,
+      "matchedGiftIds": [],
+      "keywords": [
+        "đám cưới",
+        "wedding",
+        "nhẫn"
+      ]
+    },
+    {
+      "id": "den-luon-song",
+      "fileName": "den-luon-song.webm",
+      "posterFile": "den-luon-song.jpg",
+      "nameVi": "Đèn lượn sóng",
+      "nameEn": "Neon Wave Lights",
+      "category": "tiktok_classic",
+      "renderMode": "native_alpha",
+      "width": 720,
+      "height": 1280,
+      "durationSec": 4.53,
+      "hasAudio": false,
+      "sizeBytes": 2849536,
+      "sha256": "2bc9429136cbfac8c1ae7c91979ca40d9f73745ade09802938f6a0ca5bd2cf41",
+      "minCoinsHint": 99,
+      "matchedGiftIds": [
+        5680
+      ],
+      "keywords": [
+        "đèn",
+        "neon",
+        "disco"
+      ]
+    },
+    {
+      "id": "vfx-diamond-3d",
+      "fileName": "vfx-diamond-3d.webm",
+      "posterFile": "vfx-diamond-3d.jpg",
+      "nameVi": "Kim Cương Pha Lê 3D Alpha",
+      "nameEn": "Crystal Diamond 3D (Alpha)",
+      "category": "3d_alpha",
+      "renderMode": "native_alpha",
+      "width": 720,
+      "height": 720,
+      "durationSec": 7.21,
+      "hasAudio": false,
+      "sizeBytes": 2152614,
+      "sha256": "4f41c0faf1829a0044a6616a576081bc5c00ab3f8edb1ad332c0a4a39080c1b9",
+      "minCoinsHint": 100,
+      "matchedGiftIds": [],
+      "keywords": [
+        "kim cương",
+        "diamond",
+        "đá quý"
+      ]
+    },
+    {
+      "id": "phao-hoa-giay",
+      "fileName": "phao-hoa-giay.webm",
+      "posterFile": "phao-hoa-giay.jpg",
+      "nameVi": "Pháo hoa giấy",
+      "nameEn": "Confetti Party Poppers",
+      "category": "tiktok_classic",
+      "renderMode": "native_alpha",
+      "width": 720,
+      "height": 1280,
+      "durationSec": 3.2,
+      "hasAudio": false,
+      "sizeBytes": 1873785,
+      "sha256": "486442a7354d7b4bb375c3c6b16e65b5b8be326daf22eb1a5da2307d58b02836",
+      "minCoinsHint": 100,
+      "matchedGiftIds": [
+        5585
+      ],
+      "keywords": [
+        "pháo hoa giấy",
+        "confetti",
+        "party"
+      ]
+    },
+    {
+      "id": "xubot-cua-sage",
+      "fileName": "xubot-cua-sage.webm",
+      "posterFile": "xubot-cua-sage.jpg",
+      "nameVi": "XuBot của Sage",
+      "nameEn": "Sage's CoinBot",
+      "category": "tiktok_classic",
+      "renderMode": "native_alpha",
+      "width": 720,
+      "height": 1280,
+      "durationSec": 4.13,
+      "hasAudio": false,
+      "sizeBytes": 2827795,
+      "sha256": "8f72c8c2839171451cac2885840fef7c109880126bd423586d352663002d6bfe",
+      "minCoinsHint": 100,
+      "matchedGiftIds": [],
+      "keywords": [
+        "xubot",
+        "sage",
+        "robot",
+        "mỏ vàng"
+      ]
+    },
+    {
+      "id": "xe-tai-ban-kem",
+      "fileName": "xe-tai-ban-kem.webm",
+      "posterFile": "xe-tai-ban-kem.jpg",
+      "nameVi": "Xe tải bán kem",
+      "nameEn": "Sweet Ice-Cream Truck",
+      "category": "vehicle_luxury",
+      "renderMode": "native_alpha",
+      "width": 720,
+      "height": 1280,
+      "durationSec": 5.0,
+      "hasAudio": false,
+      "sizeBytes": 4079268,
+      "sha256": "3ec7e1be5ac43daf8b98499baad64d496f1cf2c0ba19440b491f999b4ca1cb0f",
+      "minCoinsHint": 199,
+      "matchedGiftIds": [],
+      "keywords": [
+        "xe kem",
+        "kem",
+        "ice cream"
+      ]
+    },
+    {
+      "id": "duong-dua-hoang-hon",
+      "fileName": "duong-dua-hoang-hon.webm",
+      "posterFile": "duong-dua-hoang-hon.jpg",
+      "nameVi": "Đường đua hoàng hôn",
+      "nameEn": "Sunset Neon Speedway",
+      "category": "vehicle_luxury",
+      "renderMode": "native_alpha",
+      "width": 720,
+      "height": 1280,
+      "durationSec": 6.1,
+      "hasAudio": false,
+      "sizeBytes": 3077649,
+      "sha256": "d5e4a152b97d458aa1022985113c581652f012c955edb6d942ea50d77eb1e3b4",
+      "minCoinsHint": 199,
+      "matchedGiftIds": [],
+      "keywords": [
+        "đường đua",
+        "speedway",
+        "sunset"
+      ]
+    },
+    {
+      "id": "mong-ly-huong",
+      "fileName": "mong-ly-huong.webm",
+      "posterFile": "mong-ly-huong.jpg",
+      "nameVi": "Mộng Lý Hương",
+      "nameEn": "Dreamy Floral Fragrance",
+      "category": "anime_ip",
+      "renderMode": "native_alpha",
+      "width": 1080,
+      "height": 1920,
+      "durationSec": 10.62,
+      "hasAudio": true,
+      "sizeBytes": 6410237,
+      "sha256": "9ff37641c8a561cd921bc84c15aebdb851969a048970e684a75cfdb543dda336",
+      "minCoinsHint": 299,
+      "matchedGiftIds": [],
+      "keywords": [
+        "mộng lý hương",
+        "nước hoa",
+        "hoa"
+      ]
+    },
+    {
+      "id": "the-gioi-lang-man",
+      "fileName": "the-gioi-lang-man.webm",
+      "posterFile": "the-gioi-lang-man.jpg",
+      "nameVi": "Thế giới lãng mạn",
+      "nameEn": "Romantic Fantasy World",
+      "category": "tiktok_classic",
+      "renderMode": "native_alpha",
+      "width": 720,
+      "height": 1280,
+      "durationSec": 8.61,
+      "hasAudio": true,
+      "sizeBytes": 3528640,
+      "sha256": "89e01b19600707a2370c5f2cd8adb3ab1a0b52817c562cbb9cb802985d1ff297",
+      "minCoinsHint": 299,
+      "matchedGiftIds": [],
+      "keywords": [
+        "lãng mạn",
+        "romantic",
+        "lâu đài"
+      ]
+    },
+    {
+      "id": "vfx-crown-3d",
+      "fileName": "vfx-crown-3d.webm",
+      "posterFile": "vfx-crown-3d.jpg",
+      "nameVi": "Vương Miện 24K 3D Alpha",
+      "nameEn": "24K Royal Crown 3D (Alpha)",
+      "category": "3d_alpha",
+      "renderMode": "native_alpha",
+      "width": 460,
+      "height": 460,
+      "durationSec": 9.54,
+      "hasAudio": false,
+      "sizeBytes": 3885106,
+      "sha256": "1a4e59c1ec24615a475a535f5952dda66270478f8ccb67741e928b0d2454bb81",
+      "minCoinsHint": 299,
+      "matchedGiftIds": [
+        5524
+      ],
+      "keywords": [
+        "vương miện",
+        "crown",
+        "tsar",
+        "vua"
+      ]
+    },
+    {
+      "id": "xe-may",
+      "fileName": "xe-may.webm",
+      "posterFile": "xe-may.jpg",
+      "nameVi": "Xe máy",
+      "nameEn": "Cyber Neon Superbike",
+      "category": "vehicle_luxury",
+      "renderMode": "native_alpha",
+      "width": 720,
+      "height": 1280,
+      "durationSec": 5.7,
+      "hasAudio": false,
+      "sizeBytes": 4381015,
+      "sha256": "e977e3bb0a7763d07da1b366bdc5cccb49c2eefea20f7d3f1f9feb70a7d66852",
+      "minCoinsHint": 299,
+      "matchedGiftIds": [
+        5765
+      ],
+      "keywords": [
+        "xe máy",
+        "motorcycle",
+        "moto"
+      ]
+    },
+    {
+      "id": "xuan-ma",
+      "fileName": "xuan-ma.webm",
+      "posterFile": "xuan-ma.jpg",
+      "nameVi": "Xuân Mã",
+      "nameEn": "Auspicious Spring White Horse",
+      "category": "tet_royal",
+      "renderMode": "native_alpha",
+      "width": 720,
+      "height": 1280,
+      "durationSec": 6.23,
+      "hasAudio": true,
+      "sizeBytes": 4118259,
+      "sha256": "b606adeb92d782d8206046758bb64bb5ddc835ca88524e6a80785bd4172b25cd",
+      "minCoinsHint": 299,
+      "matchedGiftIds": [
+        5338
+      ],
+      "keywords": [
+        "xuân mã",
+        "ngựa",
+        "horse",
+        "kỳ lân",
+        "unicorn"
+      ]
+    },
+    {
+      "id": "ho-liet-na",
+      "fileName": "ho-liet-na.webm",
+      "posterFile": "ho-liet-na.jpg",
+      "nameVi": "Hồ Liệt Na",
+      "nameEn": "Hu Liena Mystic Fox",
+      "category": "anime_ip",
+      "renderMode": "native_alpha",
+      "width": 1080,
+      "height": 1920,
+      "durationSec": 12.69,
+      "hasAudio": true,
+      "sizeBytes": 7692535,
+      "sha256": "9149d5f9b2107c82b02b9717c9156f17f742cd7583b8c6e953aac402a9605975",
+      "minCoinsHint": 500,
+      "matchedGiftIds": [],
+      "keywords": [
+        "hồ liệt na",
+        "cáo"
+      ]
+    },
+    {
+      "id": "kinich-xuat-tran",
+      "fileName": "kinich-xuat-tran.webm",
+      "posterFile": "kinich-xuat-tran.jpg",
+      "nameVi": "Kinich Xuất Trận",
+      "nameEn": "Kinich Battle Entrance",
+      "category": "anime_ip",
+      "renderMode": "native_alpha",
+      "width": 1080,
+      "height": 1920,
+      "durationSec": 13.73,
+      "hasAudio": true,
+      "sizeBytes": 6580746,
+      "sha256": "8f811df7fb957941c6d3eadae4b4910e88e4f8f6be7abd38adb551dc902e0295",
+      "minCoinsHint": 500,
+      "matchedGiftIds": [],
+      "keywords": [
+        "kinich",
+        "xuất trận"
+      ]
+    },
+    {
+      "id": "leon-va-lili",
+      "fileName": "leon-va-lili.webm",
+      "posterFile": "leon-va-lili.jpg",
+      "nameVi": "Leon Và Lili",
+      "nameEn": "Leon & Lili Kitten Duo",
+      "category": "tiktok_classic",
+      "renderMode": "native_alpha",
+      "width": 720,
+      "height": 1280,
+      "durationSec": 6.42,
+      "hasAudio": true,
+      "sizeBytes": 4764909,
+      "sha256": "05a8c666c92fc344ae1cc272365a5ae7bc33b6366fcd395f2fb71000f77c6080",
+      "minCoinsHint": 500,
+      "matchedGiftIds": [],
+      "keywords": [
+        "leon",
+        "lili",
+        "mèo",
+        "kitten"
+      ]
+    },
+    {
+      "id": "may-bay-phan-luc",
+      "fileName": "may-bay-phan-luc.webm",
+      "posterFile": "may-bay-phan-luc.jpg",
+      "nameVi": "Máy bay phản lực",
+      "nameEn": "Supersonic Private Jet",
+      "category": "vehicle_luxury",
+      "renderMode": "native_alpha",
+      "width": 720,
+      "height": 1280,
+      "durationSec": 6.0,
+      "hasAudio": false,
+      "sizeBytes": 2713898,
+      "sha256": "71a335bd9393cadefc08130a9421843265e0d5838db0f7f04fd3f15a49ced751",
+      "minCoinsHint": 500,
+      "matchedGiftIds": [
+        5767
+      ],
+      "keywords": [
+        "máy bay",
+        "chuyên cơ",
+        "jet",
+        "airplane"
+      ]
+    },
+    {
+      "id": "phuong-hoang-lua",
+      "fileName": "phuong-hoang-lua.webm",
+      "posterFile": "phuong-hoang-lua.jpg",
+      "nameVi": "Phượng hoàng lửa",
+      "nameEn": "Blazing Fire Phoenix",
+      "category": "tet_royal",
+      "renderMode": "native_alpha",
+      "width": 720,
+      "height": 1280,
+      "durationSec": 8.0,
+      "hasAudio": false,
+      "sizeBytes": 4261656,
+      "sha256": "81fc64981af73cfa98287e827f1540ba9c1adc7fb5db4731bfcdba1ba0d5d3dc",
+      "minCoinsHint": 500,
+      "matchedGiftIds": [],
+      "keywords": [
+        "phượng hoàng",
+        "phoenix",
+        "lửa"
+      ]
+    },
+    {
+      "id": "vfx-dragon-3d",
+      "fileName": "vfx-dragon-3d.webm",
+      "posterFile": "vfx-dragon-3d.jpg",
+      "nameVi": "Rồng Vàng 3D Alpha",
+      "nameEn": "Golden 3D Dragon (Alpha)",
+      "category": "3d_alpha",
+      "renderMode": "native_alpha",
+      "width": 720,
+      "height": 720,
+      "durationSec": 7.21,
+      "hasAudio": false,
+      "sizeBytes": 2154879,
+      "sha256": "2650702fd690e4029d38ae83784d74748317cf04a77bea7077e3f84d088a5067",
+      "minCoinsHint": 500,
+      "matchedGiftIds": [],
+      "keywords": [
+        "rồng",
+        "dragon",
+        "long"
+      ]
+    },
+    {
+      "id": "dieu-thuyen",
+      "fileName": "dieu-thuyen.webm",
+      "posterFile": "dieu-thuyen.jpg",
+      "nameVi": "Điêu Thuyền",
+      "nameEn": "Diaochan Lotus Dance",
+      "category": "anime_ip",
+      "renderMode": "native_alpha",
+      "width": 1080,
+      "height": 1920,
+      "durationSec": 9.64,
+      "hasAudio": true,
+      "sizeBytes": 6843820,
+      "sha256": "c2423ba18dede5a1e1b3d4838ee48ac363a33f49c6b5136486029693d348c215",
+      "minCoinsHint": 500,
+      "matchedGiftIds": [],
+      "keywords": [
+        "điêu thuyền",
+        "diaochan"
+      ]
+    },
+    {
+      "id": "dac-vu-neon",
+      "fileName": "dac-vu-neon.webm",
+      "posterFile": "dac-vu-neon.jpg",
+      "nameVi": "Đặc vụ Neon",
+      "nameEn": "Cyber Neon Secret Agent",
+      "category": "anime_ip",
+      "renderMode": "native_alpha",
+      "width": 1080,
+      "height": 1920,
+      "durationSec": 8.0,
+      "hasAudio": true,
+      "sizeBytes": 7454674,
+      "sha256": "5bdfa4784b9295e9866c4259dad03e7ed142e6f24df33cbc050f783210ac2e94",
+      "minCoinsHint": 500,
+      "matchedGiftIds": [],
+      "keywords": [
+        "đặc vụ",
+        "neon agent"
+      ]
+    },
+    {
+      "id": "bach-nguyet-quang",
+      "fileName": "bach-nguyet-quang.webm",
+      "posterFile": "bach-nguyet-quang.jpg",
+      "nameVi": "Bạch Nguyệt Quang",
+      "nameEn": "White Moonlight Sword Immortal",
+      "category": "anime_ip",
+      "renderMode": "native_alpha",
+      "width": 1080,
+      "height": 1920,
+      "durationSec": 18.63,
+      "hasAudio": true,
+      "sizeBytes": 14292920,
+      "sha256": "d25ae7513959d0bb36487016cdaf7af81263b051fa7547553d5d4cb922dfd6cc",
+      "minCoinsHint": 1000,
+      "matchedGiftIds": [],
+      "keywords": [
+        "bạch nguyệt quang"
+      ]
+    },
+    {
+      "id": "nikki",
+      "fileName": "nikki.webm",
+      "posterFile": "nikki.jpg",
+      "nameVi": "Nikki",
+      "nameEn": "Shining Nikki Starlight Gown",
+      "category": "anime_ip",
+      "renderMode": "native_alpha",
+      "width": 1080,
+      "height": 1920,
+      "durationSec": 12.89,
+      "hasAudio": true,
+      "sizeBytes": 11137489,
+      "sha256": "3e88d873dfd5a97536186775b948a0f542062928dbc9ee17bcb1976d42db4431",
+      "minCoinsHint": 1000,
+      "matchedGiftIds": [],
+      "keywords": [
+        "nikki",
+        "công chúa"
+      ]
+    },
+    {
+      "id": "raiden-shogun",
+      "fileName": "raiden-shogun.webm",
+      "posterFile": "raiden-shogun.jpg",
+      "nameVi": "Raiden Shogun",
+      "nameEn": "Raiden Shogun Lightning Slash",
+      "category": "anime_ip",
+      "renderMode": "native_alpha",
+      "width": 1080,
+      "height": 1920,
+      "durationSec": 17.75,
+      "hasAudio": true,
+      "sizeBytes": 12000634,
+      "sha256": "847e099197f69d627e44a2272b53d93eacddfd14c1c0907ed2f53246cbe84519",
+      "minCoinsHint": 1000,
+      "matchedGiftIds": [],
+      "keywords": [
+        "raiden",
+        "shogun",
+        "sấm sét"
+      ]
+    },
+    {
+      "id": "vfx-lion-3d",
+      "fileName": "vfx-lion-3d.webm",
+      "posterFile": "vfx-lion-3d.jpg",
+      "nameVi": "Sư Tử Hoàng Gia 3D Alpha",
+      "nameEn": "Royal 3D Lion (Alpha)",
+      "category": "3d_alpha",
+      "renderMode": "native_alpha",
+      "width": 720,
+      "height": 720,
+      "durationSec": 7.0,
+      "hasAudio": false,
+      "sizeBytes": 2560313,
+      "sha256": "d69504d5611a98022569d9b65c9bca522cce1a9320bcc011608cf674d85347b8",
+      "minCoinsHint": 1000,
+      "matchedGiftIds": [],
+      "keywords": [
+        "sư tử",
+        "lion",
+        "lân"
+      ]
+    },
+    {
+      "id": "than-tien",
+      "fileName": "than-tien.webm",
+      "posterFile": "than-tien.jpg",
+      "nameVi": "Thần Tiễn",
+      "nameEn": "Divine Golden Arrow",
+      "category": "anime_ip",
+      "renderMode": "native_alpha",
+      "width": 1080,
+      "height": 1920,
+      "durationSec": 17.72,
+      "hasAudio": true,
+      "sizeBytes": 14832967,
+      "sha256": "4f4acef0122b6738225fec396d975dd94602af43224ded5b1ba78053aa3f437f",
+      "minCoinsHint": 1000,
+      "matchedGiftIds": [],
+      "keywords": [
+        "thần tiễn",
+        "cung tên"
+      ]
+    },
+    {
+      "id": "am-sac-vi",
+      "fileName": "am-sac-vi.webm",
+      "posterFile": "am-sac-vi.jpg",
+      "nameVi": "Ám Sắc Vi",
+      "nameEn": "Crimson Shadow Rose",
+      "category": "anime_ip",
+      "renderMode": "native_alpha",
+      "width": 1080,
+      "height": 1920,
+      "durationSec": 20.46,
+      "hasAudio": true,
+      "sizeBytes": 12325282,
+      "sha256": "6ca052aa52735999d634bf885e541cca96f24897b934c8606467f5a5b2a01dda",
+      "minCoinsHint": 1000,
+      "matchedGiftIds": [],
+      "keywords": [
+        "ám sắc vi"
+      ]
+    },
+    {
+      "id": "o-to-the-thao",
+      "fileName": "o-to-the-thao.webm",
+      "posterFile": "o-to-the-thao.jpg",
+      "nameVi": "Ô tô thể thao",
+      "nameEn": "Supercar Drift Entrance",
+      "category": "vehicle_luxury",
+      "renderMode": "native_alpha",
+      "width": 720,
+      "height": 1280,
+      "durationSec": 7.03,
+      "hasAudio": false,
+      "sizeBytes": 7287838,
+      "sha256": "4e011dd101d144a5391fb23daaaa878292da2e3e7d1ae29358aa162a723f1c25",
+      "minCoinsHint": 1000,
+      "matchedGiftIds": [],
+      "keywords": [
+        "ô tô",
+        "siêu xe",
+        "sports car",
+        "car"
+      ]
+    },
+    {
+      "id": "pha-tran-tu",
+      "fileName": "pha-tran-tu.webm",
+      "posterFile": "pha-tran-tu.jpg",
+      "nameVi": "Phá Trận Tử",
+      "nameEn": "Dynasty General Charge",
+      "category": "anime_ip",
+      "renderMode": "native_alpha",
+      "width": 1080,
+      "height": 1920,
+      "durationSec": 16.75,
+      "hasAudio": true,
+      "sizeBytes": 19941678,
+      "sha256": "485e287b4db014de57fc81a685ba06bcc2377d7ebc071b8d568a38466a99c123",
+      "minCoinsHint": 1500,
+      "matchedGiftIds": [],
+      "keywords": [
+        "phá trận tử",
+        "tướng quân"
+      ]
+    },
+    {
+      "id": "tiktok-universe",
+      "fileName": "tiktok-universe.webm",
+      "posterFile": "tiktok-universe.jpg",
+      "nameVi": "TikTok Universe",
+      "nameEn": "TikTok Universe Supreme",
+      "category": "tiktok_classic",
+      "renderMode": "native_alpha",
+      "width": 720,
+      "height": 1280,
+      "durationSec": 9.5,
+      "hasAudio": true,
+      "sizeBytes": 12570852,
+      "sha256": "719c515a936045a08dce35e31a8298f25e7a29d1a704d2a095855b5a2a3c8710",
+      "minCoinsHint": 2000,
+      "matchedGiftIds": [],
+      "keywords": [
+        "tiktok universe",
+        "vũ trụ",
+        "universe",
+        "hành tinh"
+      ]
+    }
+  ]
+}

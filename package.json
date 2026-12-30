@@ -1,0 +1,16 @@
+{
+  "name": "@birken/tiktok-gifts",
+  "version": "1.0.0",
+  "description": "Shared Vietnam & Global TikTok LIVE Gift Catalog (1,254+ gifts sorted ascending by coins), Crisp Offline .webp Icons, and 50 Video/SFX Gift Celebration Effects with BirkenShared Local SSD Auto-Cache — Duong Birken (tik.ap.vn)",
+  "type": "module",
+  "main": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/duongbirken2510/birken-tiktok-gifts.git"
+  },
+  "author": "Duong Birken <https://www.tik.ap.vn>",
+  "license": "MIT"
+}
